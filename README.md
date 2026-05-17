@@ -1,5 +1,7 @@
 # Job Application AI Agent
 
+**Author: Chong Kiat Lim**
+
 A PyQt6 desktop application that automates job searching, resume management, cover letter generation, and application tracking — powered by OpenAI GPT-4o.
 
 ## Key Features

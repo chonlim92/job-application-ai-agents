@@ -1,5 +1,7 @@
 # Troubleshooting
 
+**Author: Chong Kiat Lim**
+
 ## Installation Issues
 
 ### `numpy==1.26.3` fails to install

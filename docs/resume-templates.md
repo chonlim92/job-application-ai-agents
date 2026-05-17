@@ -1,5 +1,7 @@
 # Resume Management & Cover Letter Templates
 
+**Author: Chong Kiat Lim**
+
 ## Resume Categories
 
 Resumes are organized by category to match different job types. Each category has its own set of search keywords and can hold multiple resume versions.

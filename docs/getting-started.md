@@ -1,5 +1,7 @@
 # Getting Started
 
+**Author: Chong Kiat Lim**
+
 This guide walks you through installing, configuring, and launching the Job Application AI Agent for the first time.
 
 ## System Requirements

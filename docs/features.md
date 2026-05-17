@@ -1,5 +1,7 @@
 # Features Guide
 
+**Author: Chong Kiat Lim**
+
 The application has six main tabs, each serving a different part of the job application workflow.
 
 ---

@@ -1,5 +1,7 @@
 # Custom Scrapers
 
+**Author: Chong Kiat Lim**
+
 The app supports two ways to add your own job board scrapers: **CSS selector mode** (no coding required) and **Python script mode** (full control).
 
 Both are configured via **File → Settings → Custom Sources**.

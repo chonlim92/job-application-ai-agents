@@ -1,5 +1,7 @@
 # Configuration Guide
 
+**Author: Chong Kiat Lim**
+
 All settings can be configured via the **Settings dialog** (`File → Settings` or `Ctrl+,`) or through environment variables in a `config/.env` file.
 
 ## Settings Priority
