@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+.job_application_venv/
+.venv/
+venv/
+
+# Environment variables
+config/.env
+
+# App data
+data/
+applications/
+job_search.db
+settings.json
+user_scrapers/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
